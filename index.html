@@ -8,10 +8,10 @@
  <!-- Превью для WhatsApp, Telegram и ВК -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ёлка добра хвостикам">
-<meta property="og:url" content="https://yulia210787-maker.github.io/elka-dobra-hvostiki/preview.jpg">
+<meta property="og:url" content="https://github.io">
 <meta property="og:title" content="Стань Дедом Морозом для хвостика! — Армавир">
 <meta property="og:description" content="Выберите питомца или подарок из списка нужд для котиков Армавира. Без сборов на личные карты — вся помощь адресная.">
-<meta property="og:image" content="https://yulia210787-maker.github.io/elka-dobra-hvostiki/preview.jpg">
+<meta property="og:image" content="https://github.io">
 <style>
   body { font-family: Arial, sans-serif; margin: 0; background: #f4f7f5; color: #222; }
   header { background: linear-gradient(135deg, #1b4d3e, #2e7d32); color: #fff; text-align: center; padding: 28px 15px; }
@@ -27,7 +27,7 @@
   .wish-btn { background: #ff6f00; color: #fff; padding: 12px 18px; border-radius: 10px; text-decoration: none; font-weight: bold; }
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; }
   .card { background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 3px 10px rgba(0,0,0,0.08); display: flex; flex-direction: column; }
-   .card img { width: 100%; height: 270px; object-fit: cover; object-position: top; background: #e0e0e0; }
+  .card img { width: 100%; height: 270px; object-fit: cover; object-position: top; background: #e0e0e0; }
   .c-body { padding: 14px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
   .c-body h3 { margin: 0 0 6px; font-size: 18px; color: #1b4d3e; }
   .c-body p { margin: 0 0 12px; font-size: 14px; line-height: 1.4; color: #444; }
@@ -57,7 +57,10 @@
   </div>
 
   <h2 id="tonya" class="sec-title">🎄 Приют «СтырьКота» (куратор Тоня)</h2>
-  <p style="text-align:center;">ПВЗ Армавир: Ozon — ул. Мира, 431 | Wildberries — ул. Мира, 76</p>
+  <div class="wish-box">
+    <a class="wish-btn" href="https://ozon.ru/t/vFgr2Iv" target="_blank">🎁 Вишлист «СтырьКота» на Ozon (ПВЗ: ул. Мира, 431)</a>
+    <a class="wish-btn" href="https://wildberries.ru/wlg/fvmuwsox" target="_blank">🎁 Вишлист «СтырьКота» на WB (ПВЗ: ул. Мира, 76а)</a>
+  </div>
   <details>
     <summary>🎁 Открыть чек-лист подарков для приюта «СтырьКота» (Тоня)</summary>
     <p style="margin-top:10px; font-size:14px; line-height:1.5;">
@@ -74,8 +77,8 @@
 
   <h2 id="lena" class="sec-title">🎄 Приют «Catsea» (куратор Лена)</h2>
   <div class="wish-box">
-    <a class="wish-btn" href="https://ozon.ru" target="_blank">🎁 Вишлист Catsea на Ozon (ПВЗ: К. Либкнехта, 97/1)</a>
-    <a class="wish-btn" href="https://wildberries.ru" target="_blank">🎁 Вишлист Catsea на WB (ПВЗ: Тургенева, 93)</a>
+    <a class="wish-btn" href="https://ozon.ru/t/U4e6CoW" target="_blank">🎁 Вишлист Catsea на Ozon (ПВЗ: К. Либкнехта, 97/1)</a>
+    <a class="wish-btn" href="https://wildberries.ru/wlg/uqv5bngh" target="_blank">🎁 Вишлист Catsea на WB (ПВЗ: Тургенева, 93)</a>
   </div>
   <details>
     <summary>🎁 Открыть общий список нужд приюта «Catsea» (Лена)</summary>
@@ -115,7 +118,11 @@ const tonyaList = [
   {n:"Кайя (3 мес.)", f:"kaya.jpg", d:"Нежная шоколадная малышка, привита, здорова. Со стерилизацией."},
   {n:"Теодор (3 мес.)", f:"teodor.jpg", d:"Дымчато-шоколадный котик, привит, здоров. С кастрацией."},
   {n:"Лея (3 мес.)", f:"leya.jpg", d:"Бело-чёрная пушистая принцесса, привита, здорова. Со стерилизацией."},
-  {n:"Зара и Забава", f:"zara_zabava.jpg", d:"Особенные собачки на постоянной передержке. Ищут финкураторов."}
+  {n:"Зара и Забава", f:"zara_zabava.jpg", d:"Особенные собачки на постоянной передержке. Ищут финкураторов."},
+  {n:"Пират (13+ лет)", f:"pirat.jpg", d:"Пожилой пёс-инвалид, всю жизнь на передержке. Нужны мягкий корм, пелёнки и финкураторы."},
+  {n:"Таир", f:"tair.png", d:"Спасён щенком у трассы. Добрый и ласковый к людям и собакам (не дружит с кошками), будет крупным. Привит, ищет дом."},
+  {n:"Голубь Цыпа", f:"cypa.jpg", d:"Спасён птенцом со сломанной лапкой и травмой позвоночника. Нужны зерновая смесь, витамины и уход."},
+  {n:"Голубь Патрик", f:"patrik.jpg", d:"Подобран с инфекциями, сейчас идёт на поправку. Нужны зерновой корм, минеральные добавки и опека."}
 ];
 
 const lenaList = [
@@ -128,6 +135,7 @@ const lenaList = [
   {n:"Маришка (5 лет)", f:"marishka.jpg", d:"Белоснежная красавица, стерилизована, обработана."},
   {n:"Ева (3 года)", f:"eva.jpg", d:"Компактная собачка (16 кг), стерилизована, обработана."},
   {n:"Плюшка (4 года)", f:"plyushka.jpg", d:"Пушистая добрая собака, стерилизована, обработана."},
+
   {n:"Мишка (4 года)", f:"mishka.jpg", d:"Уютный рыжий пёс, обработан. Мечтает о своём дворе."},
   {n:"Помпончик", f:"pomponchik.jpg", d:"Обработан от паразитов. Ищет любящую семью."},
   {n:"Света (4 года, МКБ)", f:"sveta_mkb.jpg", d:"Стерилизована, нужен лечебный корм Уринари."},
